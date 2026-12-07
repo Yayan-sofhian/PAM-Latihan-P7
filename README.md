@@ -27,7 +27,7 @@ Menu di `composeApp/.../App.kt` hanya untuk memilih latihan yang dibuka.
 
 ## Cara menjalankan
 
-Desktop (paling cepat, tanpa emulator):
+Desktop :
 
 ```powershell
 .\gradlew.bat :composeApp:run
